@@ -20,4 +20,9 @@ router.get('/:id', (req: Request, res: Response) => {
   res.json({ message: `Get package ${req.params.id} endpoint - not implemented yet` });
 });
 
+router.put('/:id/status', (req: Request, res: Response) => {
+  // TODO: Implement get package by id logic
+  res.json({ message: `Get package ${req.params.id} endpoint - not implemented yet` });
+});
+
 export default router;

@@ -11,7 +11,13 @@ router.get('/:packageId', (req: Request, res: Response) => {
 // POST /api/tracking/:packageId/location
 router.post('/:packageId/location', (req: Request, res: Response) => {
   // TODO: Implement update package location logic
-  res.json({ message: `Update location for package ${req.params.packageId} endpoint - not implemented yet` });
+  res.json({ message: `Update location for packageID ${req.params.packageId} endpoint - not implemented yet` });
+});
+
+// GET /api/tracking/:packageId/route
+router.get('/:packageId/route', (req: Request, res: Response) => {
+  // TODO: Implement update package location logic
+  res.json({ message: `Receive route for packageID ${req.params.packageId} endpoint - not implemented yet` });
 });
 
 export default router;

@@ -63,10 +63,17 @@ io.on('connection', (socket: Socket) => {
 // Starta sensor service för realtidsdata
 const sensorService = new SensorService(io);
 
+const mongooseOptions = {
+  ssl: true,
+  serverSelectionTimeoutMS: 30000,
+  retryWrites: false, // Viktigt för Cosmos DB
+  maxPoolSize: 10
+};
+
 // Anslut till MongoDB
 mongoose.connect(MONGODB_URI)
   .then(() => {
-    console.log('Ansluten till MongoDB');
+    console.log('✅ Ansluten till MongoDB');
     server.listen(PORT, () => {
       console.log(`Server körs på port ${PORT}`);
     });

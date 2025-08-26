@@ -17,7 +17,19 @@ router.post('/', (req: Request, res: Response) => {
 // GET /api/sensors/:packageId
 router.get('/:packageId', (req: Request, res: Response) => {
   // TODO: Implement get sensor readings for package logic
-  res.json({ message: `Get sensor readings for package ${req.params.packageId} endpoint - not implemented yet` });
+  res.json({ message: `Get sensor readings from packageID ${req.params.packageId} endpoint - not implemented yet` });
+});
+
+// GET /api/sensors/:packageId/history
+router.get('/:packageId/history', (req: Request, res: Response) => {
+  // TODO: Implement get sensor readings for package logic
+  res.json({ message: `Get sensor readings for packageID history ${req.params.packageId} endpoint - not implemented yet` });
+});
+
+// GET /api/sensors/:packageId/latest
+router.get('/:packageId/latest', (req: Request, res: Response) => {
+  // TODO: Implement get sensor readings for package logic
+  res.json({ message: `Get sensor readings for packageID latest data ${req.params.packageId} endpoint - not implemented yet` });
 });
 
 export default router;
